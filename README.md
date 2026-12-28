@@ -62,6 +62,18 @@ One platform for students, alumni, faculty and recruiters. It began as **MCA Con
 
 ---
 
+## 🔥 Giraph Virtual Lab
+
+<a href="https://mcaproject2025.vercel.app/"><img src="assets/giraph-lab.jpg" width="100%" alt="Giraph Virtual Lab home page, showing a graph burning run on a nine-vertex path" /></a>
+
+**[Open the interactive lab](https://mcaproject2025.vercel.app/)** · [View code](https://github.com/25mcmc34-kumarshivam/APACHE-GIRAPH-PROJECT-)
+
+Our MCA Semester III project: a distributed algorithm for the **Graph Burning Problem** on **Apache Giraph**. Pick the ignition vertices and watch the fire spread round by round. In our largest verified run, Giraph and Python matched on all **348,087 vertices**.
+
+Built with **Archana Kumari**, supervised by **Dr. Anjeneya Swami Kare**.
+
+---
+
 ## 🚀 More Projects
 
 <table>
@@ -94,26 +106,20 @@ One platform for students, alumni, faculty and recruiters. It began as **MCA Con
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕸️ Apache Giraph Algorithms</h3>
-      <p>PageRank, BFS, shortest paths and Graph Burning on Hadoop, with reproducible datasets and measured outputs.</p>
-      <p><code>Hadoop</code> <code>Giraph</code> <code>Python</code></p>
-      <p><a href="https://github.com/25mcmc34-kumarshivam/APACHE-GIRAPH-PROJECT-">View code</a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3>☁️ EdgeFlow Simulator</h3>
       <p>A small model of an edge network, with request routing, replicated nodes, TTL caching and automatic failover.</p>
       <p><code>Python</code> <code>Sockets</code> <code>Distributed Computing</code></p>
       <p><a href="https://github.com/25mcmc34-kumarshivam/Cloudflare-Workers-DC-PROJECT">View code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🧠 Shivakshi (markmap-pdf)</h3>
       <p>Turns a Markdown file into a full vector mind map PDF. Includes a drag-and-drop Windows app.</p>
       <p><code>Python</code> <code>Markmap</code> <code>Chromium</code></p>
       <p><a href="https://github.com/25mcmc34-kumarshivam/mindmap">View code</a></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>⚡ Parallel Computing Programs</h3>
       <p>24 lab programs, each with its source, run commands and recorded output.</p>
       <p><code>MPI</code> <code>Pthreads</code> <code>OpenMP</code> <code>CUDA</code></p>
